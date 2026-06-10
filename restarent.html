@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            restarent website!!!
+        </title>
+        
+        <style>
+
+            .*{
+                padding: 0;
+                margin: 0;
+                box-sizing:border-box;
+            }
+            .logo{
+                display:flex;
+                justify-content:space-around;
+                margin-top:20px;
+                
+            }
+            .menu a{
+                text-decoration: none;
+                font-size: 25px;
+                color:rgb(247, 9, 132);
+                margin-right: 20px;
+            }
+            .logo img{
+                border-radius: 10px;
+            }
+            .search_banner{
+                background: url(food.png);
+                background-size:cover;
+                background-position:center;
+                height:350px;
+                display:flex;
+                justify-content:center;
+                align-items:center;
+                padding:0 20px;
+
+            }
+            .search{
+                display: flex;
+                width: 100%;
+                max-width: 700px;
+                background-color: aliceblue;
+                border-radius:5px;
+                overflow: hidden;
+                box-shadow: 0px 4px 10px black;
+            }
+            .search-input{
+                flex:1;
+                border:1px double black;
+                padding:15 25px;
+                font-size: 18px;
+                outline: none;
+                width:300px;
+                height: 40px;
+                
+                            
+            }
+            .search-btn{
+                background-color:rgb(240, 20, 141);
+                color: aliceblue;
+                border: none;
+                padding: 0 25px;
+                font-size: 16px;
+                cursor: pointer;
+               }
+               .title h1{
+                justify-content:center;
+                align-items: center;
+                margin-left:40%;
+                font-size: 50px;
+               
+               }
+               .items{
+                background-color:rgba(221, 195, 195, 0.555);
+                display: flex;
+                gap:50px;
+                margin-left:30px;
+                justify-content: center;
+                padding: 20px 20px;
+               }
+               .items>div>img{
+                border-radius: 10px;
+               }
+               .items>div>p{
+                font-size: 40px;
+                font-weight: 400;
+                color:rgb(250, 248, 248);
+                position:relative;
+                bottom:130px;
+                left:200px;
+               }
+               .menu>h1{
+                display: flex;
+                justify-content: center;
+                font-size:50px;
+               }
+               .wow>div>img{
+                height:130;
+                width: 130px;
+                border-radius: 30px;
+               }
+               .wow{
+                display:grid;
+                grid-template-columns: repeat(2,1fr);
+                gap:20px;
+                background:rgb(199, 195, 195);
+                }
+                .content>h1{
+                    text-align:center;
+                    margin-bottom: 30px;
+                }
+                .card{
+                    background: white;
+                    border-radius: 15px;
+                    padding:20px;
+                    display: flex;
+                    align-items: flex-start;
+                    box-shadow:0 2px 8px black;
+                    gap:20px;
+                }
+                .content h2{
+                    margin-bottom:10px;
+                    font-weight: normal;
+                }
+                .content p{
+                    color:gray;
+                    margin-bottom:15px;
+                    line-height:1.5;
+                }
+                .content>button{
+                    background: rgb(231, 6, 107);
+                    color:white;
+                    border:none;
+                    padding:5px 15px;
+                    border-radius:5px;
+                 cursor: pointer;
+                }
+                .content>button:hover{
+                    background:green;
+                }
+              .see-all{
+                cursor: pointer;
+                text-align:center;
+                color:rgb(234, 63, 123);
+                margin-top:30px;
+              }
+              .in{
+                display: flex;
+                justify-content: center;
+                align-items: center;
+              }
+              .fa>p{
+                text-align: center;
+                padding-top: 20px;
+                padding-bottom: 20px;
+                justify-content: center;
+              }
+              .director{
+                color:rgba(241, 31, 147, 0.73);
+                cursor: pointer;
+              }
+
+            </style>
+    </head>
+    <body>
+        <div class="logo">
+            <img src="logo.png">
+            <div class="menu">
+                <a href="#">Home</a>
+                <a href="#">Categories</a>
+                <a href="#">Foods</a>
+                <a href="#">Contacts</a>
+            </div>
+        </div>
+        <hr>
+        <section class="search_banner">
+            <form class="search">
+                
+                <input type="text" placeholder="Search For Food" class="search-input">
+                <button type="submit" class="search-btn">Search</button>
+            </form>
+        </section>
+        <div class="title">
+           <h1>Explore Foods </h1>
+        </div>
+        <div class="items">
+            <div>
+                <img src="pizza.png">
+                <p>Pizza</p>
+            </div>
+            <div>
+                <img src="burger.png">
+                <p>Burger</p>
+            </div>
+            <div>
+                <img src="momo.png">
+                <p>Momo</p>
+            </div>
+        </div>   
+        <div class="menu">
+           <h1>Food Menu</h1>
+        </div>
+        <div class="wow">
+            <div class="card">
+            <img src="item1.png">
+            <div class="content">
+            <h3>Food Title</h3>
+            <h2>$2.3</h2>
+            <p>Made with Italian Sauce, Chicken, and organice vegetables</p>
+            <button>Order Now</button>
+            </div>
+            </div>
+
+            <div class="card">
+            <img src="item2.png">
+            <div class="content">
+            <h3>Smoky Burger</h3>
+            <h2>$2.3</h2>
+            <p>Made with Italian Sauce, Chicken, and organice vegetables</p>
+            <button>Order Now</button>
+            </div>
+            </div>
+
+            <div class="card">
+            <img src="item4.png">
+            <div class="content">
+            <h3>Nice Burger</h3>
+            <h2>$2.3</h2>
+            <p>Made with Italian Sauce, Chicken, and organice vegetables</p>
+            <button>Order Now</button>
+            </div>
+            </div>
+
+            <div class="card">
+            <img src="item3.png">
+            <div class="content">
+            <h3>Food Title</h3>
+            <h2>$2.3</h2>
+            <p>Made with Italian Sauce, Chicken, and organice vegetables</p>
+            <button>Order Now</button>
+            </div>
+            </div>
+
+            <div class="card">
+            <img src="item1.png">
+            <div class="content">
+            <h3>Food Title</h3>
+            <h2>$2.3</h2>
+            <p>Made with Italian Sauce, Chicken, and organice vegetables</p>
+            <button>Order Now</button>
+            </div>
+            </div>
+
+            <div class="card">
+            <img src="item6.png">
+            <div class="content">
+            <h3>Chicken Steam Momo</h3>
+            <h2>$2.3</h2>
+            <p>Made with Italian Sauce, Chicken, and organice vegetables</p>
+            <button>Order Now</button>
+            </div>
+            </div>
+             
+        </div>
+        <h3 class="see-all">See All Foods</h3>
+        <div class="in">
+            <img src="in.png">
+            </div>
+            <div>
+                <i class="fa fa-instagram"></i>
+            <i class="fa fa-facebook"></i>
+            </div>
+            <div class="fa">
+          <p text-align="center">All rights reserved. Designed By<span class="director">SudeepAcharjee</span></p>
+        </div>
+
+     </body>
+</html>
